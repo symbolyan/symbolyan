@@ -122,12 +122,6 @@ def commit_and_push(message: str) -> None:
 
     last_error = ""
     for attempt in range(1, 4):
-        pull = run_git(
-            "pull", "--rebase", "--autostash", "origin", branch, check=False
-        )
-        if pull.returncode != 0:
-            print("git pull 失败：", pull.stderr)
-            run_git("rebase", "--abort", check=False)
         push = run_git(
             "push", "origin", f"HEAD:refs/heads/{branch}", check=False
         )
@@ -136,7 +130,14 @@ def commit_and_push(message: str) -> None:
             return
         last_error = push.stderr
         print(f"第 {attempt} 次 push 失败：", last_error)
-        time.sleep(2)
+        if attempt < 3:
+            pull = run_git(
+                "pull", "--rebase", "--autostash", "origin", branch, check=False
+            )
+            if pull.returncode != 0:
+                print("git pull 失败：", pull.stderr)
+                run_git("rebase", "--abort", check=False)
+            time.sleep(2)
     raise RuntimeError(f"git push 连续失败：{last_error}")
 
 
