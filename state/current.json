@@ -9,25 +9,45 @@
     ".c.....c.",
     "p.p.p.p.p",
     ".........",
-    ".........",
-    "P.P.P.P.P",
+    "..P......",
+    "P...P.P.P",
     ".C.....C.",
     ".........",
     "RHEAKAEHR"
   ],
-  "turn": "red",
-  "moves": [],
+  "turn": "black",
+  "moves": [
+    {
+      "ply": 1,
+      "color": "red",
+      "notation": "兵七进一",
+      "user": "symbolyan",
+      "issue": 3,
+      "at": "2026-12-08T08:42:41+00:00",
+      "from": [
+        6,
+        2
+      ],
+      "to": [
+        5,
+        2
+      ],
+      "captured": null
+    }
+  ],
   "history": [
-    "rheakaehr/........./.c.....c./p.p.p.p.p/........./........./P.P.P.P.P/.C.....C./........./RHEAKAEHR r"
+    "rheakaehr/........./.c.....c./p.p.p.p.p/........./........./P.P.P.P.P/.C.....C./........./RHEAKAEHR r",
+    "rheakaehr/........./.c.....c./p.p.p.p.p/........./..P....../P...P.P.P/.C.....C./........./RHEAKAEHR b"
   ],
   "result": null,
-  "last_mover": null,
-  "last_move_at": null,
-  "last_issue": 2,
+  "last_mover": "symbolyan",
+  "last_move_at": "2026-12-08T08:42:41+00:00",
+  "last_issue": 3,
   "leaderboard": {},
   "handled_issues": [
     1,
-    2
+    2,
+    3
   ],
   "archived": false
 }
