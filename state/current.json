@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "game_no": 1,
-  "started_at": "2026-12-08T08:06:49+00:00",
+  "game_no": 2,
+  "started_at": "2026-12-08T08:23:40+00:00",
   "ended_at": null,
   "board": [
     "rheakaehr",
@@ -11,41 +11,23 @@
     ".........",
     ".........",
     "P.P.P.P.P",
-    ".C..C....",
+    ".C.....C.",
     ".........",
     "RHEAKAEHR"
   ],
-  "turn": "black",
-  "moves": [
-    {
-      "ply": 1,
-      "color": "red",
-      "notation": "炮二平五",
-      "user": "symbolyan",
-      "issue": 1,
-      "at": "2026-12-08T08:15:09+00:00",
-      "from": [
-        7,
-        7
-      ],
-      "to": [
-        7,
-        4
-      ],
-      "captured": null
-    }
-  ],
+  "turn": "red",
+  "moves": [],
   "history": [
-    "rheakaehr/........./.c.....c./p.p.p.p.p/........./........./P.P.P.P.P/.C.....C./........./RHEAKAEHR r",
-    "rheakaehr/........./.c.....c./p.p.p.p.p/........./........./P.P.P.P.P/.C..C..../........./RHEAKAEHR b"
+    "rheakaehr/........./.c.....c./p.p.p.p.p/........./........./P.P.P.P.P/.C.....C./........./RHEAKAEHR r"
   ],
   "result": null,
-  "last_mover": "symbolyan",
-  "last_move_at": "2026-12-08T08:15:09+00:00",
-  "last_issue": 1,
+  "last_mover": null,
+  "last_move_at": null,
+  "last_issue": 2,
   "leaderboard": {},
   "handled_issues": [
-    1
+    1,
+    2
   ],
   "archived": false
 }
