@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -50 100 100" width="100" height="100" role="img" aria-label="黑士">
+  <title>黑士</title>
+  <defs>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="2.2" stdDeviation="2.2" flood-color="#4a3214" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <circle r="44" fill="#faf4e6" stroke="#241f1a" stroke-width="2.4" filter="url(#shadow)"/>
+  <circle r="37" fill="none" stroke="#241f1a" stroke-width="1.4" opacity=".3"/>
+  <path d="M-3.40 -27.14 5.41 -26.26Q5.35 -25.57 4.84 -25.10Q4.34 -24.63 3.15 -24.44V25.82H-3.40ZM-29.00 -5.32H17.80L21.70 -10.35Q21.70 -10.35 22.46 -9.78Q23.21 -9.22 24.34 -8.34Q25.48 -7.45 26.70 -6.45Q27.93 -5.44 29.00 -4.50Q28.75 -3.49 27.18 -3.49H-28.50ZM-25.54 25.32H14.53L18.56 20.29Q18.56 20.29 19.28 20.85Q20.00 21.42 21.14 22.30Q22.27 23.18 23.53 24.22Q24.79 25.26 25.79 26.14Q25.54 27.14 24.03 27.14H-25.04Z" fill="#241f1a"/>
+</svg>

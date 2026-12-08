@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "game_no": 1,
+  "started_at": "2026-12-08T08:06:49+00:00",
+  "ended_at": null,
+  "board": [
+    "rheakaehr",
+    ".........",
+    ".c.....c.",
+    "p.p.p.p.p",
+    ".........",
+    ".........",
+    "P.P.P.P.P",
+    ".C.....C.",
+    ".........",
+    "RHEAKAEHR"
+  ],
+  "turn": "red",
+  "moves": [],
+  "history": [
+    "rheakaehr/........./.c.....c./p.p.p.p.p/........./........./P.P.P.P.P/.C.....C./........./RHEAKAEHR r"
+  ],
+  "result": null,
+  "last_mover": null,
+  "last_move_at": null,
+  "last_issue": null,
+  "leaderboard": {},
+  "handled_issues": [],
+  "archived": false
+}
