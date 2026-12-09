@@ -7,15 +7,15 @@
     "rheakaehr",
     ".........",
     ".c.....c.",
-    "p.p.p.p.p",
-    ".........",
+    "p.p.p...p",
+    "......p..",
     "..P......",
     "P...P.P.P",
     ".C.....C.",
     ".........",
     "RHEAKAEHR"
   ],
-  "turn": "black",
+  "turn": "red",
   "moves": [
     {
       "ply": 1,
@@ -33,21 +33,42 @@
         2
       ],
       "captured": null
+    },
+    {
+      "ply": 2,
+      "color": "black",
+      "notation": "卒7进1",
+      "user": "WZHER",
+      "issue": 4,
+      "at": "2026-12-09T01:54:43+00:00",
+      "from": [
+        3,
+        6
+      ],
+      "to": [
+        4,
+        6
+      ],
+      "captured": null
     }
   ],
   "history": [
     "rheakaehr/........./.c.....c./p.p.p.p.p/........./........./P.P.P.P.P/.C.....C./........./RHEAKAEHR r",
-    "rheakaehr/........./.c.....c./p.p.p.p.p/........./..P....../P...P.P.P/.C.....C./........./RHEAKAEHR b"
+    "rheakaehr/........./.c.....c./p.p.p.p.p/........./..P....../P...P.P.P/.C.....C./........./RHEAKAEHR b",
+    "rheakaehr/........./.c.....c./p.p.p...p/......p../..P....../P...P.P.P/.C.....C./........./RHEAKAEHR r"
   ],
   "result": null,
-  "last_mover": "symbolyan",
-  "last_move_at": "2026-12-08T08:42:41+00:00",
-  "last_issue": 3,
-  "leaderboard": {},
+  "last_mover": "WZHER",
+  "last_move_at": "2026-12-09T01:54:43+00:00",
+  "last_issue": 4,
+  "leaderboard": {
+    "WZHER": 1
+  },
   "handled_issues": [
     1,
     2,
-    3
+    3,
+    4
   ],
   "archived": false
 }
