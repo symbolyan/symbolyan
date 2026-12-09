@@ -11,11 +11,11 @@
     "......p..",
     "..P......",
     "P...P.P.P",
-    ".C.....C.",
+    "....C..C.",
     ".........",
     "RHEAKAEHR"
   ],
-  "turn": "red",
+  "turn": "black",
   "moves": [
     {
       "ply": 1,
@@ -50,25 +50,45 @@
         6
       ],
       "captured": null
+    },
+    {
+      "ply": 3,
+      "color": "red",
+      "notation": "炮八平五",
+      "user": "wenxiuncle",
+      "issue": 5,
+      "at": "2026-12-09T05:15:50+00:00",
+      "from": [
+        7,
+        1
+      ],
+      "to": [
+        7,
+        4
+      ],
+      "captured": null
     }
   ],
   "history": [
     "rheakaehr/........./.c.....c./p.p.p.p.p/........./........./P.P.P.P.P/.C.....C./........./RHEAKAEHR r",
     "rheakaehr/........./.c.....c./p.p.p.p.p/........./..P....../P...P.P.P/.C.....C./........./RHEAKAEHR b",
-    "rheakaehr/........./.c.....c./p.p.p...p/......p../..P....../P...P.P.P/.C.....C./........./RHEAKAEHR r"
+    "rheakaehr/........./.c.....c./p.p.p...p/......p../..P....../P...P.P.P/.C.....C./........./RHEAKAEHR r",
+    "rheakaehr/........./.c.....c./p.p.p...p/......p../..P....../P...P.P.P/....C..C./........./RHEAKAEHR b"
   ],
   "result": null,
-  "last_mover": "WZHER",
-  "last_move_at": "2026-12-09T01:54:43+00:00",
-  "last_issue": 4,
+  "last_mover": "wenxiuncle",
+  "last_move_at": "2026-12-09T05:15:50+00:00",
+  "last_issue": 5,
   "leaderboard": {
-    "WZHER": 1
+    "WZHER": 1,
+    "wenxiuncle": 1
   },
   "handled_issues": [
     1,
     2,
     3,
-    4
+    4,
+    5
   ],
   "archived": false
 }
