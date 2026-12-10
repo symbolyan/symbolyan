@@ -11,11 +11,11 @@
     "......p..",
     "..P......",
     "P...P.P.P",
-    "....C..C.",
+    "..H.C..C.",
     ".........",
-    "RHEAKAEHR"
+    "R.EAKAEHR"
   ],
-  "turn": "red",
+  "turn": "black",
   "moves": [
     {
       "ply": 1,
@@ -84,6 +84,23 @@
         6
       ],
       "captured": null
+    },
+    {
+      "ply": 5,
+      "color": "red",
+      "notation": "马八进七",
+      "user": "RooDontCare",
+      "issue": 8,
+      "at": "2026-12-10T02:39:01+00:00",
+      "from": [
+        9,
+        1
+      ],
+      "to": [
+        7,
+        2
+      ],
+      "captured": null
     }
   ],
   "history": [
@@ -91,15 +108,17 @@
     "rheakaehr/........./.c.....c./p.p.p.p.p/........./..P....../P...P.P.P/.C.....C./........./RHEAKAEHR b",
     "rheakaehr/........./.c.....c./p.p.p...p/......p../..P....../P...P.P.P/.C.....C./........./RHEAKAEHR r",
     "rheakaehr/........./.c.....c./p.p.p...p/......p../..P....../P...P.P.P/....C..C./........./RHEAKAEHR b",
-    "rheakae.r/........./.c....hc./p.p.p...p/......p../..P....../P...P.P.P/....C..C./........./RHEAKAEHR r"
+    "rheakae.r/........./.c....hc./p.p.p...p/......p../..P....../P...P.P.P/....C..C./........./RHEAKAEHR r",
+    "rheakae.r/........./.c....hc./p.p.p...p/......p../..P....../P...P.P.P/..H.C..C./........./R.EAKAEHR b"
   ],
   "result": null,
-  "last_mover": "WZHER",
-  "last_move_at": "2026-12-09T08:41:54+00:00",
-  "last_issue": 6,
+  "last_mover": "RooDontCare",
+  "last_move_at": "2026-12-10T02:39:01+00:00",
+  "last_issue": 8,
   "leaderboard": {
     "WZHER": 2,
-    "wenxiuncle": 1
+    "wenxiuncle": 1,
+    "RooDontCare": 1
   },
   "handled_issues": [
     1,
@@ -107,7 +126,8 @@
     3,
     4,
     5,
-    6
+    6,
+    8
   ],
   "archived": false
 }
