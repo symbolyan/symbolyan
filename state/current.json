@@ -4,8 +4,8 @@
   "started_at": "2026-12-08T08:23:40+00:00",
   "ended_at": null,
   "board": [
-    "rheakae.r",
-    ".........",
+    ".heakae.r",
+    "r........",
     ".c....hc.",
     "p.p.p...p",
     "......p..",
@@ -15,7 +15,7 @@
     ".........",
     "R.EAKAEHR"
   ],
-  "turn": "black",
+  "turn": "red",
   "moves": [
     {
       "ply": 1,
@@ -101,6 +101,23 @@
         2
       ],
       "captured": null
+    },
+    {
+      "ply": 6,
+      "color": "black",
+      "notation": "车1进1",
+      "user": "WZHER",
+      "issue": 9,
+      "at": "2026-12-11T02:06:38+00:00",
+      "from": [
+        0,
+        0
+      ],
+      "to": [
+        1,
+        0
+      ],
+      "captured": null
     }
   ],
   "history": [
@@ -109,14 +126,15 @@
     "rheakaehr/........./.c.....c./p.p.p...p/......p../..P....../P...P.P.P/.C.....C./........./RHEAKAEHR r",
     "rheakaehr/........./.c.....c./p.p.p...p/......p../..P....../P...P.P.P/....C..C./........./RHEAKAEHR b",
     "rheakae.r/........./.c....hc./p.p.p...p/......p../..P....../P...P.P.P/....C..C./........./RHEAKAEHR r",
-    "rheakae.r/........./.c....hc./p.p.p...p/......p../..P....../P...P.P.P/..H.C..C./........./R.EAKAEHR b"
+    "rheakae.r/........./.c....hc./p.p.p...p/......p../..P....../P...P.P.P/..H.C..C./........./R.EAKAEHR b",
+    ".heakae.r/r......../.c....hc./p.p.p...p/......p../..P....../P...P.P.P/..H.C..C./........./R.EAKAEHR r"
   ],
   "result": null,
-  "last_mover": "RooDontCare",
-  "last_move_at": "2026-12-10T02:39:01+00:00",
-  "last_issue": 8,
+  "last_mover": "WZHER",
+  "last_move_at": "2026-12-11T02:06:38+00:00",
+  "last_issue": 9,
   "leaderboard": {
-    "WZHER": 2,
+    "WZHER": 3,
     "wenxiuncle": 1,
     "RooDontCare": 1
   },
@@ -127,7 +145,8 @@
     4,
     5,
     6,
-    8
+    8,
+    9
   ],
   "archived": false
 }
