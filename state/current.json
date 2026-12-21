@@ -11,11 +11,11 @@
     "......p..",
     "..P......",
     "P...P.P.P",
-    "..H.C..C.",
+    ".RH.C..C.",
     ".........",
-    ".REAKAEHR"
+    "..EAKAEHR"
   ],
-  "turn": "red",
+  "turn": "black",
   "moves": [
     {
       "ply": 1,
@@ -152,6 +152,23 @@
         3
       ],
       "captured": null
+    },
+    {
+      "ply": 9,
+      "color": "red",
+      "notation": "车八进二",
+      "user": "mishmanners",
+      "issue": 12,
+      "at": "2026-12-21T23:50:27+00:00",
+      "from": [
+        9,
+        1
+      ],
+      "to": [
+        7,
+        1
+      ],
+      "captured": null
     }
   ],
   "history": [
@@ -163,17 +180,19 @@
     "rheakae.r/........./.c....hc./p.p.p...p/......p../..P....../P...P.P.P/..H.C..C./........./R.EAKAEHR b",
     ".heakae.r/r......../.c....hc./p.p.p...p/......p../..P....../P...P.P.P/..H.C..C./........./R.EAKAEHR r",
     ".heakae.r/r......../.c....hc./p.p.p...p/......p../..P....../P...P.P.P/..H.C..C./........./.REAKAEHR b",
-    ".heakae.r/r......../...c..hc./p.p.p...p/......p../..P....../P...P.P.P/..H.C..C./........./.REAKAEHR r"
+    ".heakae.r/r......../...c..hc./p.p.p...p/......p../..P....../P...P.P.P/..H.C..C./........./.REAKAEHR r",
+    ".heakae.r/r......../...c..hc./p.p.p...p/......p../..P....../P...P.P.P/.RH.C..C./........./..EAKAEHR b"
   ],
   "result": null,
-  "last_mover": "symbolyan",
-  "last_move_at": "2026-12-21T08:43:39+00:00",
-  "last_issue": 11,
+  "last_mover": "mishmanners",
+  "last_move_at": "2026-12-21T23:50:27+00:00",
+  "last_issue": 12,
   "leaderboard": {
     "WZHER": 3,
     "wenxiuncle": 1,
     "RooDontCare": 1,
-    "jason1015-coder": 1
+    "jason1015-coder": 1,
+    "mishmanners": 1
   },
   "handled_issues": [
     1,
@@ -185,7 +204,8 @@
     8,
     9,
     10,
-    11
+    11,
+    12
   ],
   "archived": false
 }
