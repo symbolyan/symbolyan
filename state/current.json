@@ -6,7 +6,7 @@
   "board": [
     ".heakae.r",
     "r........",
-    ".c....hc.",
+    "...c..hc.",
     "p.p.p...p",
     "......p..",
     "..P......",
@@ -15,7 +15,7 @@
     ".........",
     ".REAKAEHR"
   ],
-  "turn": "black",
+  "turn": "red",
   "moves": [
     {
       "ply": 1,
@@ -135,6 +135,23 @@
         1
       ],
       "captured": null
+    },
+    {
+      "ply": 8,
+      "color": "black",
+      "notation": "炮2平4",
+      "user": "symbolyan",
+      "issue": 11,
+      "at": "2026-12-21T08:43:39+00:00",
+      "from": [
+        2,
+        1
+      ],
+      "to": [
+        2,
+        3
+      ],
+      "captured": null
     }
   ],
   "history": [
@@ -145,12 +162,13 @@
     "rheakae.r/........./.c....hc./p.p.p...p/......p../..P....../P...P.P.P/....C..C./........./RHEAKAEHR r",
     "rheakae.r/........./.c....hc./p.p.p...p/......p../..P....../P...P.P.P/..H.C..C./........./R.EAKAEHR b",
     ".heakae.r/r......../.c....hc./p.p.p...p/......p../..P....../P...P.P.P/..H.C..C./........./R.EAKAEHR r",
-    ".heakae.r/r......../.c....hc./p.p.p...p/......p../..P....../P...P.P.P/..H.C..C./........./.REAKAEHR b"
+    ".heakae.r/r......../.c....hc./p.p.p...p/......p../..P....../P...P.P.P/..H.C..C./........./.REAKAEHR b",
+    ".heakae.r/r......../...c..hc./p.p.p...p/......p../..P....../P...P.P.P/..H.C..C./........./.REAKAEHR r"
   ],
   "result": null,
-  "last_mover": "jason1015-coder",
-  "last_move_at": "2026-12-18T11:56:14+00:00",
-  "last_issue": 10,
+  "last_mover": "symbolyan",
+  "last_move_at": "2026-12-21T08:43:39+00:00",
+  "last_issue": 11,
   "leaderboard": {
     "WZHER": 3,
     "wenxiuncle": 1,
@@ -166,7 +184,8 @@
     6,
     8,
     9,
-    10
+    10,
+    11
   ],
   "archived": false
 }
