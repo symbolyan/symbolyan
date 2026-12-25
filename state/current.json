@@ -5,7 +5,7 @@
   "ended_at": null,
   "board": [
     "..eakae.r",
-    "rR.......",
+    ".r.......",
     "..hc..hc.",
     "p.p.p...p",
     "......p..",
@@ -15,7 +15,7 @@
     ".........",
     "..EAKAEHR"
   ],
-  "turn": "black",
+  "turn": "red",
   "moves": [
     {
       "ply": 1,
@@ -203,6 +203,23 @@
         1
       ],
       "captured": null
+    },
+    {
+      "ply": 12,
+      "color": "black",
+      "notation": "车1平2",
+      "user": "symbolyan",
+      "issue": 15,
+      "at": "2026-12-25T06:14:40+00:00",
+      "from": [
+        1,
+        0
+      ],
+      "to": [
+        1,
+        1
+      ],
+      "captured": "R"
     }
   ],
   "history": [
@@ -217,12 +234,13 @@
     ".heakae.r/r......../...c..hc./p.p.p...p/......p../..P....../P...P.P.P/..H.C..C./........./.REAKAEHR r",
     ".heakae.r/r......../...c..hc./p.p.p...p/......p../..P....../P...P.P.P/.RH.C..C./........./..EAKAEHR b",
     "..eakae.r/r......../..hc..hc./p.p.p...p/......p../..P....../P...P.P.P/.RH.C..C./........./..EAKAEHR r",
-    "..eakae.r/rR......./..hc..hc./p.p.p...p/......p../..P....../P...P.P.P/..H.C..C./........./..EAKAEHR b"
+    "..eakae.r/rR......./..hc..hc./p.p.p...p/......p../..P....../P...P.P.P/..H.C..C./........./..EAKAEHR b",
+    "..eakae.r/.r......./..hc..hc./p.p.p...p/......p../..P....../P...P.P.P/..H.C..C./........./..EAKAEHR r"
   ],
   "result": null,
-  "last_mover": "mishmanners",
-  "last_move_at": "2026-12-24T12:18:47+00:00",
-  "last_issue": 14,
+  "last_mover": "symbolyan",
+  "last_move_at": "2026-12-25T06:14:40+00:00",
+  "last_issue": 15,
   "leaderboard": {
     "WZHER": 3,
     "wenxiuncle": 1,
@@ -243,7 +261,8 @@
     11,
     12,
     13,
-    14
+    14,
+    15
   ],
   "archived": false
 }
