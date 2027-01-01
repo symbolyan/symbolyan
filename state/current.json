@@ -8,14 +8,14 @@
     ".r.......",
     "..hc..h..",
     "p.p.p...p",
-    "......pc.",
+    "......p..",
     "P.P......",
     "....P.P.P",
     "..H.C..CR",
     ".........",
-    "..EAKAEH."
+    "..EAKAEc."
   ],
-  "turn": "black",
+  "turn": "red",
   "moves": [
     {
       "ply": 1,
@@ -271,6 +271,23 @@
         8
       ],
       "captured": null
+    },
+    {
+      "ply": 16,
+      "color": "black",
+      "notation": "炮8进5",
+      "user": "jason1015-coder",
+      "issue": 20,
+      "at": "2027-01-01T19:40:12+00:00",
+      "from": [
+        4,
+        7
+      ],
+      "to": [
+        9,
+        7
+      ],
+      "captured": "H"
     }
   ],
   "history": [
@@ -289,17 +306,18 @@
     "..eakae.r/.r......./..hc..hc./p.p.p...p/......p../..P....../P...P.P.P/..H.C..C./........./..EAKAEHR r",
     "..eakae.r/.r......./..hc..hc./p.p.p...p/......p../P.P....../....P.P.P/..H.C..C./........./..EAKAEHR b",
     "..eakae.r/.r......./..hc..h../p.p.p...p/......pc./P.P....../....P.P.P/..H.C..C./........./..EAKAEHR r",
-    "..eakae.r/.r......./..hc..h../p.p.p...p/......pc./P.P....../....P.P.P/..H.C..CR/........./..EAKAEH. b"
+    "..eakae.r/.r......./..hc..h../p.p.p...p/......pc./P.P....../....P.P.P/..H.C..CR/........./..EAKAEH. b",
+    "..eakae.r/.r......./..hc..h../p.p.p...p/......p../P.P....../....P.P.P/..H.C..CR/........./..EAKAEc. r"
   ],
   "result": null,
-  "last_mover": "mishmanners",
-  "last_move_at": "2026-12-31T07:55:57+00:00",
-  "last_issue": 19,
+  "last_mover": "jason1015-coder",
+  "last_move_at": "2027-01-01T19:40:12+00:00",
+  "last_issue": 20,
   "leaderboard": {
     "WZHER": 3,
     "wenxiuncle": 1,
     "RooDontCare": 1,
-    "jason1015-coder": 2,
+    "jason1015-coder": 3,
     "mishmanners": 4
   },
   "handled_issues": [
@@ -319,7 +337,8 @@
     15,
     16,
     18,
-    19
+    19,
+    20
   ],
   "archived": false
 }
